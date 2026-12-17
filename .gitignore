@@ -1,3 +1,4 @@
-*.lnk
-*.bat
 .history
+*.bat
+*.code-workspace
+*.lnk
