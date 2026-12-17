@@ -15,8 +15,6 @@
 
 GitHub: [https://github.com/wdssmq/HelloZBlog](https://github.com/wdssmq/HelloZBlog "wdssmq/HelloZBlog: Z-BlogPHP 插件开发演示")「[部署查看](https://wdssmq.github.io/HelloZBlog/#/ "GitHub Pages")」「推荐」
 
-Gitea: [https://git.mizuno2023.xyz/wdssmq/HelloZBlog](https://git.mizuno2023.xyz/wdssmq/HelloZBlog "wdssmq/HelloZBlog: Z-BlogPHP 插件开发演示（同步）")「自建」
-
 ~~Gitee: [https://gitee.com/wdssmq/HelloZBlog](https://gitee.com/wdssmq/HelloZBlog "HelloZBlog: Z-BlogPHP 插件开发演示（同步）")~~
 
 ----
