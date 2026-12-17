@@ -100,7 +100,7 @@ require $blogpath . 'zb_system/admin/admin_top.php';
     if (is_file(HelloZBlog_Path("doc-html"))) {
       $docUrl = str_replace("index.html", "", HelloZBlog_Path("doc-html", "host"));
     } else {
-      $docUrl = "https://github.com/wdssmq/HelloZBlog/tree/master/docs#readme";
+      $docUrl = "https://github.com/wdssmq/HelloZBlog/tree/main/docs#readme";
     }
     ?>
     <p>教程文档：<?php echo HelloZBlog_a($docUrl, "教程文档", 0, 1); ?></p>

@@ -78,7 +78,7 @@ function HelloZBlog_debug()
   if (1 == 2) {
 
     // 代码片段 ["log", "v_log", "var_dump", "print"]
-    // 详细说明见：https://github.com/wdssmq/HelloZBlog/tree/master/docs#%E4%BB%A3%E7%A0%81%E7%89%87%E6%AE%B5
+    // 详细说明见：https://github.com/wdssmq/HelloZBlog/tree/main/docs#%E4%BB%A3%E7%A0%81%E7%89%87%E6%AE%B5
     // debug
     // ob_clean();
     echo __FILE__ . "丨" . __LINE__ . ":<br>\n";
