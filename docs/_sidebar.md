@@ -1,4 +1,6 @@
-- [Z-BlogPHP 插件开发教程](README.md)
+- 首页
+
+  - [Z-BlogPHP 插件开发教程](/)
 
 - 各种碎片化教程
 
