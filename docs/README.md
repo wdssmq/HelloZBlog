@@ -165,7 +165,7 @@ https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pa
 
 > 本节重点不是如何创建工作区，而是建议将 zb_system 文件夹纳入到每个插件的工作区以方便开发。
 
-将演示插件正确放置到 plugin 目录后，在插件文件夹内有一个 HelloZBlog.code-workspace 文件，内容如下：
+将演示插件正确放置到 plugin 目录后，在插件文件夹内新建 HelloZBlog.code-workspace 文件，内容如下：
 
 ```json
 {
@@ -184,6 +184,8 @@ https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pa
   }
 }
 ```
+
+保存后用 VSCode 打开该文件，即可进入工作区。
 
 **一个很重要的快捷键：`ctrl + shift + f`**
 

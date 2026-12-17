@@ -10,7 +10,7 @@ Z-BlogPHP 插件开发演示
 
 进入插件管理启用本插件；
 
-安装 VSCode，之后双击插件内的`HelloZBlog.code-workspace`；
+安装 VSCode，之后用 VSCode 打开插件文件夹，并按教程「工作区」一节新建 `HelloZBlog.code-workspace`；
 
 配合[**教程文档**](docs#readme "教程文档")，开始折腾吧。。
 

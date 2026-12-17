@@ -19,7 +19,7 @@
    - [ ] `Ctrl + L`：选中当前行；
    - [ ] 按住 `Alt` 后操作鼠标，可以插入多个光标或者选中多处文本内容，然后同时编辑；
    - [ ] `Ctrl + Shift + B`：
-       - 如果工作区路径正确，并且正确安装了 docsify-cli，将自动执行 `docsify serve docs`；
+       - 已按[工作区](README?id=工作区)一节新建并打开工作区，并且正确安装了 docsify-cli 时，将自动执行 `docsify serve docs`；
        - 需要根据实际项目配置 `.vscode/tasks.json` 文件；
 
 注：

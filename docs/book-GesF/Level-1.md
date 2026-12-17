@@ -28,7 +28,25 @@
    - [ ] `ssh-keygen -t ecdsa`
    - [ ] `code ~/.ssh/id_ecdsa.pub`
 7. [ ] 克隆仓库至本地；
-8. [ ] 打开 `HelloZBlog.code-workspace` 工作区；
+8. [ ] 在插件文件夹内新建 `HelloZBlog.code-workspace` 并打开，内容如下：
+
+   ```json
+   {
+     "folders": [
+       {
+         "path": "."
+       },
+       {
+         "path": "../../../zb_system"
+       }
+     ],
+     "settings": {
+       "intelephense.environment.includePaths": [
+         "../../../zb_system"
+       ]
+     }
+   }
+   ```
 9. [ ] 安装**工作区内推荐的插件**；「参考：更多[VSCode 推荐插件](book-tips/2022-07?id=vscode-设置推荐插件 "VSCode 推荐插件")」
 10. [ ] 标记以上任务为完成并提交修改；
 
