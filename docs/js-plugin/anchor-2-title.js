@@ -6,6 +6,19 @@
   function $na(e) {
     return document.querySelectorAll(e);
   }
+  // 取条目自身的文字；顶层条目的 <p> 里还嵌着子级链接，只取其中的 <a>
+  function getItemText(el) {
+    const link = el.querySelector(":scope > a");
+    if (link) {
+      return link.innerText;
+    }
+    const p = el.querySelector(":scope > p");
+    if (!p) {
+      return "";
+    }
+    const inner = p.querySelector("a") || p;
+    return inner.innerText;
+  }
 
   // 从左侧列表获取多级标题
   function getTitleDef() {
@@ -20,7 +33,8 @@
       map.r3 = value;
     };
     const checkActive = (el, oFlag) => {
-      if (el.classList.contains("active")) {
+      // 顶层条目会多套一层 <p>，active 加在 <p> 上而不是 <li> 上
+      if (el.classList.contains("active") || el.querySelector(":scope > p.active")) {
         oFlag.activeIsMe = true;
       }
       if (el.querySelector(".active") || oFlag.activeIsMe) {
@@ -29,7 +43,7 @@
       return false;
     };
     const checkH3 = (el, oFlag) => {
-      let text = el.querySelector("p,a").textContent;
+      let text = getItemText(el);
       // get id in location.hash
       const id = ((str) => {
         str = decodeURI(str);
@@ -41,7 +55,8 @@
         text = id;
       }
 
-      if ($n(`h3#${text}`)) {
+      const $h3 = document.getElementById(text);
+      if ($h3 && $h3.tagName === "H3") {
         oFlag.h3IsMe = true;
         return true;
       }
@@ -60,10 +75,10 @@
           if (checkH3($elCur, oFlag) && oFlag.activeIsMe) {
             $elPick = $elCur.parentElement.previousElementSibling;
           }
-          titleMap[`r${mapKeyNum}`] = $elPick.querySelector("p,a").innerText;
+          titleMap[`r${mapKeyNum}`] = getItemText($elPick);
           if (oFlag.activeIsMe) {
             if (oFlag.h3IsMe) {
-              doOffset(titleMap, $elCur.querySelector("p,a").innerText);
+              doOffset(titleMap, getItemText($elCur));
             }
             break;
           } else {
@@ -78,15 +93,16 @@
     const $r1List = $na(".sidebar-nav>ul>li");
     parseList($r1List);
 
-    // 拼接为字符串
-    titleMap.strTitle = titleMap.r3 + " - " + titleMap.r2 + " - " + titleMap.r1;
-    titleMap.strTitle = titleMap.strTitle.replace(/^\s+-\s+/g, " ");
+    // 拼接为字符串，跳过空层级
+    titleMap.strTitle = [titleMap.r3, titleMap.r2, titleMap.r1]
+      .filter((item) => item)
+      .join(" - ");
     return titleMap;
   }
 
   function updateTitle() {
     const oNewTitle = getTitleDef();
-    if (oNewTitle.strTitle !== " - ") {
+    if (oNewTitle.strTitle) {
       document.title = oNewTitle.strTitle;
     }
   }
