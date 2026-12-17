@@ -19,7 +19,7 @@
    - [ ] `Ctrl + Shift + P`：命令面板；
    - [ ] `Ctrl + Shift + V`：Markdown: 打开预览；
    - [ ] `Ctrl + Shift + X`：查看: 显示 扩展；
-3. [ ] 下载并安装 [Git](https://git-scm.com/ "Git")；「参考：[安装指引](https://www.wdssmq.com/post/20140804123.html "安装指引")」
+3. [ ] 下载并安装 [Git](https://git-scm.com/ "Git")；「参考：[安装指引](https://cnb.cool/GesF-Lib/git-tutorial "安装指引")」
 4. [ ] 配置 git 的用户名和邮箱；
    1. [ ] `git config --global user.name "Your Name"`
    2. [ ] `git config --global user.email "user@example.com"`
